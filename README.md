@@ -521,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/suhanigupta786/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1615-maximal-network-rank](https://github.com/suhanigupta786/Leetcode/tree/master/1615-maximal-network-rank) |
 | [2076-process-restricted-friend-requests](https://github.com/suhanigupta786/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/suhanigupta786/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/suhanigupta786/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
