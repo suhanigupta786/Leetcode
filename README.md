@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/suhanigupta786/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/suhanigupta786/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/suhanigupta786/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2615-sum-of-distances](https://github.com/suhanigupta786/Leetcode/tree/master/2615-sum-of-distances) |
 | [2747-count-zero-request-servers](https://github.com/suhanigupta786/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/suhanigupta786/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/suhanigupta786/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/suhanigupta786/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/suhanigupta786/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/suhanigupta786/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2615-sum-of-distances](https://github.com/suhanigupta786/Leetcode/tree/master/2615-sum-of-distances) |
 | [2747-count-zero-request-servers](https://github.com/suhanigupta786/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/suhanigupta786/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/suhanigupta786/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/suhanigupta786/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/suhanigupta786/Leetcode/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/suhanigupta786/Leetcode/tree/master/2256-minimum-average-difference) |
+| [2615-sum-of-distances](https://github.com/suhanigupta786/Leetcode/tree/master/2615-sum-of-distances) |
 | [3312-sorted-gcd-pair-queries](https://github.com/suhanigupta786/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/suhanigupta786/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/suhanigupta786/Leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
